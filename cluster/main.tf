@@ -4,3 +4,7 @@ module "ecs-cluster" {
   name              = "terraform-ecs-fargate-demo"
   containerInsights = "enabled"
 }
+module "ecs-td" {
+  source  = "Nikan2016/ecs-id/aws"
+  cluster = "terraform-ecs-fargate-demo"
+}
